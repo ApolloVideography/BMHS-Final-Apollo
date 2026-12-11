@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+body { 
+margin: 0;
+}
+.uhalf {
+background-image: url("IMG_7257.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.flex-parent {
+    height: 247px;
+    background-color: #c4c4c4d9;
+    display:flex;
+    justify-content: center;
+    position: relative;
+    top: 50px;
+    align-items: center;
+    gap: 55px;
+    font-family: "Jacques Francois", serif;
+    font-size: 28px;
+    height: 120px;
+}
+.flex-parent a {
+    font-weight: bold;
+    color: #292D98;
+    text-decoration: none;
+}
+.uhalf h1 {
+    font-size: 60px;
+    height: 30px;
+    color: #292d98;
+    justify-content: flex-start;
+    align-items: flex-end;
+    padding-left: 30px;
+     font-family: "Jacques Francois", serif;
+}
+.uhalf h2 {
+    font-size: 25px;
+    height: 10px;
+  color: black;
+    font-family: "Jacques Francois", serif;
+    padding-left: 30px;
+}
+h2 button {
+     margin-top: 20px;
+    background-color: #292D98;
+    color: white;
+    Border-width: 0px;
+    font-size: 40px;
+    border-radius: 25px;
+    height: 60px;
+    width: 225px;
+font-family: "IBMPlexSerif-bold", serif;
+}
+h2 button:active {
+    background-color: #1c1f6b;
+}
+.flex-bottom {
+    margin-top: 405px;
+    display:flex;
+    justify-content: center;
+}
+.flex-bottom div {
+    border-top: 4px solid #d72829;
+   border-bottom: 4px solid #8b1c1d;
+    border-left: 4px solid #8b1c1d;
+    border-right: 4px solid #d72829;
+    display:flex;
+    flex-direction: column;
+    justify-content: top;
+text-align: center;
+ align-items: center;
+ height: 220px;
+ padding-top:5px;
+ padding-left: 15px;
+    padding-right: 15px;
+}
+.flex-bottom button {
+    background-color: #b22122;
+    border-width: 0px;
+    padding: 0px;
+     font-family: "IBMPlexSerif-bold", serif;
+         font-size: 40px;
+    color: white;
+    width: 25%;
+}
+.flex-bottom div:active {
+    background-color: #671617;
+}
+.button-link {
+    background-color: #b22122;
+    border-width: 0px;
+    padding: 0px;
+     font-family: "IBMPlexSerif-bold", serif;
+         font-size: 40px;
+    color: white;
+    width: 25%;
+    text-decoration: none;
+}
+.button-link:active {
+    background-color: #671617;
+}
+.flex-bottom img {
+  width: 175px;
+    height: 100px;
+}
+.flex-bottom p {
+    font-family: "IBM Plex Serif", serif;
+    font-size: 20px;
+    margin: 5px;
+}
+.bhalf {
+    background-image: url("BHALF.png");
+  background-size: cover;
+  background-position: center;
+
+  margin-top: -43px;
+}
+.bhalf h1 {
+    font-size: 60px;
+    height: 30px;
+    color: black;
+    text-align: center;
+    font-family: "Jacques Francois", serif;
+    padding-bottom: 40px;
+    padding-top: 50px;
+}
+.bhalf h2 {
+    font-size: 42px;
+    height: 10px;
+    color: black;
+    font-family: "Jacques Francois", serif;
+    text-align: center;
+padding-left: 150px;
+padding-right: 150px;
+}
+.card {
+ display:flex;
+    flex-direction: row;
+    gap: 75px;
+  text-align: center;
+  justify-content: center;
+  padding-bottom: 200px;
+}
+.card div {
+    width: 300px;
+  height: 380px;
+  display: flex;
+    flex-direction: column;
+  border-top: 4px solid white;
+  border-left: 4px solid white;
+  border-bottom: 4px solid black;
+  border-right: 4px solid black;
+    background-color: #c4c4c4;
+    padding-left: 15px;
+    padding-right: 15px;
+padding-bottom:30px;
+padding-top: 25px;
+
+}
+.card h3 {
+  font-family: "IBM Plex Serif", serif;
+  font-size: 34px;
+  flex-grow: 1;
+  margin:0%;
+}
+.card p {
+  font-family: "IBM Plex Serif", serif;
+  font-size: 22px;
+  margin:0;
+
+}
+.card img {
+    justify-content: top;
+    height: 200px;
+    width:300px;
+    align-self: center;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+}
+.card div:active {
+    background-color: #ABABAB;
+}
+.card button {
+    background-color: #c4c4c4;
+    border-width: 0px;
+    padding: 0px;
+}
+.flex-info {
+    background-color: #b22122;
+    display:flex;
+    color: white;
+    height: fit-content;
+    flex-direction: column;
+    padding: 20px;
+    padding-left:30px;
+    padding-right:30px;
+}
+.flex-info h1 {
+    justify-content: top;
+    font-family: "Jacques Francois", serif;
+    font-size: 60px;
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    margin:0%;
+}
+.flex-info p {
+    justify-content: top;
+    font-family: "IBM Plex Serif", serif;
+    font-size: 24px;
+    line-height: 1.6;
+    color: white;
+    text-align: left;
+    padding-left: 30px;
+}
+.footer {
+    background-color: #292D98;
+    color: white;
+    padding: 60px;
+}
+.footer h1 {
+font-size: 40px;
+    font-family: "Jacques Francois", serif;
+}
+.footer table {
+padding-left: 1100px;
+margin-top: -160px;
+    font-family: "IBM Plex Serif", serif;
+    font-size: 16px;
+}
+.footer th {
+    text-align: right;
+    padding-left: 20px;
+    padding-bottom: 10px;
+align-items: flex-end;
+justify-content: flex-end;
+    gap: 20px;
+    text-decoration: underline;
+}
+.footer p {
+    text-align: flex-start;
+    font-size: 24px;
+    text-decoration:none;
+}
+.footer a {
+    text-decoration: none;
+    color: white;
+}
+.footer-title {
+    display:flex;
+    position: relative;
+    align-items: center;
+    padding-top: 20px;
+    gap: 30px;
+}
+.uhalfabout {
+background-image: url("BMHS-Schoolhouse.webp");
+  background-size: cover;
+  background-position: center;
+      padding-bottom: 500px;
+}
+.uhalflib {
+background-image: url("BMHS-Library.png");
+  background-size: cover;
+  background-position: center;
+      padding-bottom: 500px;
+}
